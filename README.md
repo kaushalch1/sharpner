@@ -1,6 +1,6 @@
-# SpinCut – Manual Mechanical Pencil Sharpener
+# Manual Mechanical Pencil Sharpener
 
-SpinCut is a manual pencil sharpener designed in Fusion 360. It has a custom designed body with a crank handle that rotates the cutter using two spur gears. The smaller gear is connected to the crank and drives the larger gear, which rotates the cutter. It also has a removable drawer at the bottom to collect pencil shavings. The body has a graphite grey finish with black and orange details, and the transparent amber drawer makes it easy to see the collected shavings.
+this is a manual pencil sharpener designed in Fusion 360. It has a custom designed body with a crank handle that rotates the cutter using two spur gears. The smaller gear is connected to the crank and drives the larger gear, which rotates the cutter. It also has a removable drawer at the bottom to collect pencil shavings.the body has a graphite grey finish with black and orange details, and the transparent amber drawer makes it easy to see the collected shavings.
 
 ## Features
 
@@ -20,21 +20,25 @@ SpinCut is a manual pencil sharpener designed in Fusion 360. It has a custom des
 
 | Part | Description | Qty |
 |------|-------------|-----|
-| Main Body | Holds all the internal components | 1 |
-| Top Cover | Covers the top of the sharpener | 1 |
-| Bottom Plate | Closes the bottom of the body | 1 |
-| Front Panel | Holds the pencil insertion mechanism | 1 |
-| Pencil Guide | Keeps the pencil aligned with the cutter | 1 |
-| Entry Bezel | Finishes the pencil insertion opening | 1 |
-| Crank Arm | Used to rotate the input shaft | 1 |
-| Crank Grip | Handle for turning the crank | 1 |
-| Input Shaft | Transfers rotation from the crank to the gear | 1 |
-| 20T Gear | Smaller gear connected to the input shaft | 1 |
-| 40T Gear | Larger gear connected to the cutter shaft | 1 |
-| Cutter Assembly | Rotates to represent the sharpening mechanism | 1 |
-| Shavings Drawer | Collects the pencil shavings | 1 |
-| Sliding Rails | Allow the drawer to slide in and out | 2 |
-| Collection Chute | Guides shavings into the drawer | 1 |
+| Main Body | holds all the parts inside the sharpener | 1 |
+| Top Cover | covers the top of the body | 1 |
+| Bottom Plate | closes the bottom of the body | 1 |
+| Front Panel | has the opening for inserting the pencil | 1 |
+| Pencil Guide Tube | keeps the pencil in the correct position | 1 |
+| Entry Bezel | ring around the pencil opening | 1 |
+| Alignment Collar | keeps the pencil aligned with the cutter | 1 |
+| Crank Arm | used to rotate the sharpener | 1 |
+| Crank Grip | handle used to turn the crank | 1 |
+| Input Shaft | connects the crank to the small gear | 1 |
+| Shaft Supports | hold the shafts in place | 1 |
+| 20T Gear | small gear connected to the crank shaft | 1 |
+| 40T Gear | larger gear connected to the cutter shaft | 1 |
+| Cutter Shaft | holds and rotates the cutter | 1 |
+| Cutter Body | part that does the sharpening | 1 |
+| Shavings Drawer | collects the pencil shavings | 1 |
+| Sliding Rails | help the drawer slide in and out | 2 |
+| Collection Chute | guides the shavings into the drawer | 1 |
+| Inspection Window | lets us see inside the body | 1 |
 
 ## Gear Specifications
 
@@ -72,20 +76,5 @@ Source: `BOM.csv`
 10. check the complete assembly for any collisions or alignment issues.
 
 ## Images
-
-Add the Fusion 360 renders and screenshots here.
-
-- complete assembled model
-- front and side views
-- gear and cutter assembly
-- shavings drawer
-- exploded view
-- technical drawings
-
-## Software
-
-- Autodesk Fusion 360
-
-## Project Status
-
-The complete CAD model has been designed and assembled in Fusion 360. The crank, gears, cutter and shavings drawer have been included in the assembly. The movement and alignment have been checked in the CAD model. Physical manufacturing and testing are not done yet.
+<img width="986" height="607" alt="image" src="https://github.com/user-attachments/assets/74b83c5b-80d4-4a4c-9e95-fa325ded29ec" />
+<img width="1115" height="736" alt="image" src="https://github.com/user-attachments/assets/e7ca7659-c158-44be-9586-0342b489e6db" />
