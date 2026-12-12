@@ -38,18 +38,24 @@ during this phase,i worked on designing the internal gear mechanism and cutter a
 
 -------
 # date:12/12
-# time spent:hr
+# time spent:2hr
 ## description:
 i worked on designing the shavings collection system during this part.i created a removable container to collect the pencil shavings produced by the cutter and added sliding rails on both sides so it could be easily pulled out and inserted back this was like my dream sharpner.i also designed a front handle to make the drawer easier to access and added small details to match the overall look of the sharpener. I created a simple collection guide below the cutter to direct the shavings into the container. I made sure the drawer was properly aligned with the enclosure and checked that it could slide without touching with the other components.
 ## images:  
+<img width="472" height="398" alt="image" src="https://github.com/user-attachments/assets/13f0cf53-5385-4c46-9b8f-bb6aad7762f3" />
+<img width="613" height="578" alt="image" src="https://github.com/user-attachments/assets/a1607f12-3cf6-4cad-bf1e-58f2808e3455" />
+<img width="470" height="740" alt="image" src="https://github.com/user-attachments/assets/e78b961a-ae13-423d-9269-a71371ceddc0" />
+<img width="922" height="706" alt="image" src="https://github.com/user-attachments/assets/36d3348e-e032-44c3-8f14-a0d501892818" />
 
 
 -------
 # date:12/12
-# time spent:hr
+# time spent: 1.25hr
 ## description:
-i worked on bringing all the previously designed components together into one complete assembly.i checked the positioning of the enclosure,pencil hole, crank mechanism, gears, cutter and shavings collection drawer. I also verified the joints and tested the movement of the crank and gear mechanism to make sure everything was working properly in the CAD model. After assembling everything, I checked for possible collisions and alignment issues and made the required adjustments. I then organised the components in Fusion 360 and prepared the exploded view, technical drawings and final renders and then i had exported everything and uploaded in the repo. 
-## images:  
-
+i worked on bringing all the previously designed components together into one complete assembly.i changed to custom colors and theni checked the positioning of the enclosure also added some text to the body,pencil hole, crank mechanism, gears, cutter and shavings collection drawer. I also verified the joints and tested the movement of the crank and gear mechanism to make sure everything was working properly in the CAD model. After assembling everything, I checked for possible collisions and alignment issues and made the required adjustments. I then organised the components in Fusion 360 and prepared the exploded view, technical drawings and final renders and then i had exported everything and uploaded in the repo. 
+## images:
+<img width="555" height="383" alt="image" src="https://github.com/user-attachments/assets/7b1ce5dc-99ce-4408-93a1-bff36d5d5568" />
+<img width="1225" height="695" alt="image" src="https://github.com/user-attachments/assets/aa7b84b6-2389-482e-a26d-78b11bf26390" />
+<img width="725" height="568" alt="image" src="https://github.com/user-attachments/assets/cc72b11e-d75b-4516-84bb-67b8041e92c4" />
 
 -------
