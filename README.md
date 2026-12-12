@@ -1,7 +1,7 @@
 # Manual Mechanical Pencil Sharpener
 
 this is a manual pencil sharpener designed in Fusion 360. It has a custom designed body with a crank handle that rotates the cutter using two spur gears. The smaller gear is connected to the crank and drives the larger gear, which rotates the cutter. It also has a removable drawer at the bottom to collect pencil shavings.the body has a graphite grey finish with black and orange details, and the transparent amber drawer makes it easy to see the collected shavings.
-
+https://www.printables.com/model/1953651-sharpner
 ## Features
 
 - custom designed body with rounded corners and angled surfaces
