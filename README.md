@@ -56,11 +56,22 @@ https://www.printables.com/model/1953651-sharpner
 ## Bill of Materials
 
 Source: `BOM.csv`
+## Bill of Materials
 
-| Item | Description |
-|------|-------------|
-| PLA / PETG filament | For the main body and other parts |
-| Transparent PETG | For the shavings drawer and inspection window |
+Source: `BOM.csv`
+
+| Item | Quantity | Price | Link to buy |
+|------|----------|-------|-------------|
+| PETG filament grey | 345 grams | $4.10 | [Buy](https://india.numakers.com/products) |
+| PETG filament black | 70 grams | $0.80 | [Buy](https://india.numakers.com/products) |
+| PETG filament orange | 25 grams | $0.25 | [Buy](https://robocraze.com/products/anycubic-petg-translucent-orange-1kg-1-75mm-petg-3d-printer-filament) |
+| TPU filament black | 6 grams | $0.10 | [Buy](https://zbotic.in/product/numakers-tpu-3d-printer-filament-1-75mm-dimensional-accuracy-0-05-mm-1-kg-spool/) |
+| M3 screws kit (6, 8, 10, 12 mm) | 1 box | $3.60 | [Buy](https://zbotic.in/product/100pcs-m3-129-grade-alloy-steel-hex-bolt-socket-head-cap-screws-kits/) |
+| M3x3 grub screws | 25 pcs | $3.25 | [Buy](https://www.moglix.com/rpi-shop-m3x3mm-full-thread-hex-head-allen-grub-socket-screw-pack-of-25/mp/msnvk13zej1j91) |
+| 6 mm steel rod | 300 mm | $1.60 | [Buy](https://robocraze.com/products/6mm-smooth-rod-300mm-stainless-steel-linear-shaft) |
+| 8 mm steel rod | 300 mm | $1.90 | [Buy](https://robocraze.com/products/300mm-stainless-steel-rod) |
+| Pencil sharpener | 1 | $1.00 | [Buy](https://www.flipkart.com/brustro-art-pencil-sharpener-long-points-manual/p/itm71fb92d9f463c) |
+| **Total** | | **$15.00** | |
 
 ## Assembly
 
